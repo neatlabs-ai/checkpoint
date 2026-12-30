@@ -353,7 +353,7 @@ If CHECKPOINT helped you find gaps before your assessor did, consider starring t
 
 ## 🏢 About NEATLABS™ / Security 360, LLC
 
-**NEATLABS™** is the innovation brand of **Security 360, LLC**, a Veteran-Owned Small Business (VOSB) with a Top Secret Facility Clearance, specializing in:
+**NEATLABS™** is the innovation brand of **Security 360, LLC**, a Veteran-Owned Small Business (VOSB) specializing in:
 
 - **CMMC compliance** — Level 2 and Level 3 preparation, C3PAO-ready documentation, SSP and POA&M development
 - **Fractional CISO services** — for defense contractors who need executive security leadership without a full-time hire
