@@ -11,7 +11,7 @@ No backend. No login. No SaaS subscription. One file, open and go.
 ![License](https://img.shields.io/badge/License-MIT-6fcf47?style=for-the-badge&labelColor=070c07)
 ![Controls](https://img.shields.io/badge/Controls-110%20%2F%20110-4a9c2f?style=for-the-badge&labelColor=070c07)
 ![Domains](https://img.shields.io/badge/Domains-14-c8a84b?style=for-the-badge&labelColor=070c07)
-![SDVOSB](https://img.shields.io/badge/SDVOSB-Security%20360%2C%20LLC-a855f7?style=for-the-badge&labelColor=070c07)
+![VOSB](https://img.shields.io/badge/VOSB-Security%20360%2C%20LLC-a855f7?style=for-the-badge&labelColor=070c07)
 ![No Dependencies](https://img.shields.io/badge/Dependencies-None-06b6d4?style=for-the-badge&labelColor=070c07)
 
 ---
@@ -353,7 +353,7 @@ If CHECKPOINT helped you find gaps before your assessor did, consider starring t
 
 ## 🏢 About NEATLABS™ / Security 360, LLC
 
-**NEATLABS™** is the innovation brand of **Security 360, LLC**, a Service-Disabled Veteran-Owned Small Business (SDVOSB) with a Top Secret Facility Clearance, specializing in:
+**NEATLABS™** is the innovation brand of **Security 360, LLC**, a Veteran-Owned Small Business (VOSB) with a Top Secret Facility Clearance, specializing in:
 
 - **CMMC compliance** — Level 2 and Level 3 preparation, C3PAO-ready documentation, SSP and POA&M development
 - **Fractional CISO services** — for defense contractors who need executive security leadership without a full-time hire
