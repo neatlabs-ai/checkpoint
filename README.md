@@ -98,7 +98,7 @@ CMMC Level 2 = NIST SP 800-171 Rev.2. The 14 domains are identical to the 14 NIS
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/neatlabs-checkpoint.git
+git clone https://github.com/neatlabs-ai/checkpoint.git
 
 # Open the tool
 open neatlabs-checkpoint/neatlabs-checkpoint.html
